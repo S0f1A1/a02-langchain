@@ -1,0 +1,5 @@
+langchain==1.7.0
+rdkit
+huggingface_hub
+llama-cpp-python==0.3.38
+jupyterlab

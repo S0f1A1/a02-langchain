@@ -1,0 +1,5 @@
+.env*
+*.gguf
+.venv/
+__pycache__/
+.ipynb_checkpoints/
